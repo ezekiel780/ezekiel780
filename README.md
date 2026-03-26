@@ -1,6 +1,10 @@
 ## Hi there 👋
 
 🧑‍💻 About Me
+
+
+
+
 Hello! I'm Balogun Ezekiel Oluwatosin, a passionate Full-Stack Engineer focused on building reliable, scalable, and secure systems. I specialize in Python (Django, DRF, FastAPI), Next.js, Nodejs, authentication architecture, database design, and Dockerized deployments.
 I thrive on turning ideas into reality and building innovative solutions that make a positive impact. As a developer, I'm dedicated to continuous learning and improvement — staying current with the latest industry trends, believing in the power of clean code and maintainable architectures to create applications that scale.
 
