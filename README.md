@@ -120,18 +120,3 @@ A digital healthcare platform that enables patients to access medical services i
 * Implemented authentication systems
 * Designed scalable database structures
 * Delivered end-to-end features across frontend and backend
-
----
-
-## 🎯 Career Focus
-
-I am focused on becoming a highly skilled engineer capable of building **production-grade distributed systems**.
-
-My interests include:
-
-* Full-Stack engineering & system design
-* API architecture & optimization
-* Cloud-native applications & DevOps
-* Building scalable real-world platforms
-
-
