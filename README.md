@@ -37,7 +37,7 @@ I am also a **Certified Kubernetes & Cloud Engineer (CNCF)** with growing experi
 
 ### 🗄️ Databases & Data Management
 
-* PostgreSQL, SQLite
+* PostgreSQL, SQLite, Supabase, Neon
 * Database design & normalization (1NF–3NF)
 * SQL query writing, optimization & debugging
 * Database inspection & analysis (DBeaver)
