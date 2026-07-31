@@ -7,7 +7,7 @@
 
 I am a passionate Full-Stack Software Engineer focused on building reliable, scalable, and secure systems.
 
-I specialize in backend development using **Python (Django, Django REST Framework, FastAPI)** and **JavaScript (Node.js, Express.js)**, along with modern frontend technologies such as **React.js, Next.js, and TypeScript**.
+I specialize in backend development using **Python (Django, Django REST Framework, FastAPI)** and **JavaScript (Node.js, Express.js, NestJS)**, along with modern frontend technologies such as **React.js, Next.js, and TypeScript**.
 
 I enjoy solving real-world problems by designing systems that are clean, maintainable, and performance-driven. My development approach emphasizes **clean architecture, scalability, and security**.
 
