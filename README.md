@@ -5,7 +5,7 @@
 
 # 👋 Hi, I'm Balogun Ezekiel Oluwatosin
 
-I am a passionate Full-Stack Software Engineer focused on building reliable, scalable, and secure systems.
+I am a Full-Stack Software Engineer focused on building reliable, scalable, and secure systems.
 
 I specialize in backend development using **Python (Django, Django REST Framework, FastAPI)** and **JavaScript (Node.js, Express.js, NestJS)**, along with modern frontend technologies such as **React.js, Next.js, and TypeScript**.
 
